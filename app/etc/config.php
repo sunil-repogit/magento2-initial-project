@@ -373,7 +373,7 @@ return [
         'Magento_WishlistAnalytics' => 1,
         'Magento_WishlistGraphQl' => 1,
         'Magento_WishlistSampleData' => 1,
-        'Eighteentech_MagentoCheckoutExtend' => 1,
+        'Eighteentech_MagentoCheckoutExtend' => 0,
         'Hiddentechies_Base' => 1,
         'Hiddentechies_Bentriz' => 1,
         'PHPCuong_CustomCheckoutFields' => 1,
