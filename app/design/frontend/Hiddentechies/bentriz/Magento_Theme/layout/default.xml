@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<body>
+    <referenceBlock name="checkout.cart.popup.proceed" remove="true">
+        <action method="setData">
+            <argument name="customer_logged_in" xsi:type="string">true</argument>
+        </action>
+    </referenceBlock>
+</body>

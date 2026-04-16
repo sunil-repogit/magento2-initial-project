@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<layout version="1.0.0">
+    <referenceBlock name="minicart.proceed.to.checkout">
+        <action method="remove"/>
+    </referenceBlock>
+</layout>

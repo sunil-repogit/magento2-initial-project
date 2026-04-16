@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="checkout_type_onepage_save_order_after">
+        <observer name="save_dob_on_order" instance="Eighteentech\MagentoCheckoutExtend\Observer\SaveDateOfBirth" />
+        <observer name="save_gender_to_order" instance="Eighteentech\MagentoCheckoutExtend\Observer\SaveGenderToOrder" />
+    </event>
+</config>
